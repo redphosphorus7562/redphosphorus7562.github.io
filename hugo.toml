@@ -1,0 +1,8 @@
+baseURL = "https://redphosphorus7562.github.io/"
+languageCode = "zh-cn"
+title = "我的技术博客"
+theme = "PaperMod"
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
